@@ -8,7 +8,7 @@ Note:
 
 
 The ans of level-3 question:
-	
+
 	CSV reads all values as strings, so we need float() to convert amount values into numbers.
-	JSON preserves data types, so json.load() automatically reads numeric values as int or float.
+    JSON preserves data types, so json.load() automatically reads numeric values as int or float.
 

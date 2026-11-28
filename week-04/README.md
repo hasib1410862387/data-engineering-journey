@@ -7,8 +7,7 @@ Note:
 	I add this files so that aneone can run (item_report.py, to_csv.py and to_json) successfully.
 
 
-The ans of level-3 question:
-
+The and of level-3 question:
 	CSV reads all values as strings, so we need float() to convert amount values into numbers.
     JSON preserves data types, so json.load() automatically reads numeric values as int or float.
 

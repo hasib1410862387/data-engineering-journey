@@ -1,0 +1,9 @@
+line_no,error_type,reason
+4,BadValueError,quantity is not a whole number: '2.5'
+7,BadValueError,unknown payment method: 'upay'
+9,DuplicateOrderError,order_id ORD100202 appears twice
+12,BadValueError,amount is not a number: ''
+16,BadValueError,bad date: '2026-11-31'
+20,MissingFieldError,"expected 8 columns, got 9"
+25,MissingFieldError,customer_name is empty
+28,BadValueError,quantity is zero or negative: 0

@@ -1,0 +1,19 @@
+ERROR  Line 4 rejected - BadValueError: quantity is not a whole number: '2.5'
+ERROR  Line 7 rejected - BadValueError: unknown payment method: 'upay'
+ERROR  Line 9 rejected - DuplicateOrderError: order_id ORD100202 appears twice
+ERROR  Line 12 rejected - BadValueError: amount is not a number: ''
+ERROR  Line 16 rejected - BadValueError: bad date: '2026-11-31'
+ERROR  Line 20 rejected - MissingFieldError: expected 8 columns, got 9
+ERROR  Line 25 rejected - MissingFieldError: customer_name is empty
+ERROR  Line 28 rejected - BadValueError: quantity is zero or negative: 0
+WARNING  Failure rate 26.7% is above the 5% limit
+WARNING  Attempt 1 failed (network drive not available) - retrying in 0.1 s
+WARNING  Attempt 2 failed (network drive not available) - retrying in 0.2 s
+ERROR  Line 4 rejected - BadValueError: quantity is not a whole number: '2.5'
+ERROR  Line 7 rejected - BadValueError: unknown payment method: 'upay'
+ERROR  Line 9 rejected - DuplicateOrderError: order_id ORD100202 appears twice
+ERROR  Line 12 rejected - BadValueError: amount is not a number: ''
+ERROR  Line 16 rejected - BadValueError: bad date: '2026-11-31'
+ERROR  Line 20 rejected - MissingFieldError: expected 8 columns, got 9
+ERROR  Line 25 rejected - MissingFieldError: customer_name is empty
+ERROR  Line 28 rejected - BadValueError: quantity is zero or negative: 0

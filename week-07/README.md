@@ -9,4 +9,4 @@ I chose to stop the pipeline with a clear error message when duplicate city name
 
 ## AI Usage Note
 
-I used ChatGPT to understand Pandas operations, debug issues, and learn about data cleaning, merging, timezone conversion, and grouping. I reviewed and ran the code myself and checked the results of each experiment to understand the behavior of the pipeline.
+I used ChatGPT to solve the environment setup issue and debug issues for couple of times. Also I used chatgtp to review my code and result.
